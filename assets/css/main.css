@@ -783,6 +783,11 @@ section,
 /*--------------------------------------------------------------
 # About Section
 --------------------------------------------------------------*/
+.about .profile-logo {
+  width: 100%;
+  max-width: 220px;
+}
+
 .about .content h2 {
   font-weight: 700;
   font-size: 24px;
